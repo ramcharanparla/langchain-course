@@ -11,6 +11,8 @@ dependencies = [
     "langchain>=1.3.14",
     "langchain-ollama>=1.1.0",
     "python-dotenv>=1.2.2",
+    "langchain_core>=1.0.0",
+    "langchain_classic"
 ]
 
 [project.scripts]
